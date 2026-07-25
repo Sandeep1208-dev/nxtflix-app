@@ -1,0 +1,47 @@
+.notfound {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 24px;
+  background:
+    radial-gradient(circle at 50% 30%, rgba(224, 55, 74, 0.15), transparent 55%),
+    var(--color-bg);
+}
+
+.notfound__code {
+  font-family: var(--font-display);
+  font-size: 120px;
+  line-height: 1;
+  margin: 0;
+  color: var(--color-accent);
+}
+
+.notfound__title {
+  font-family: var(--font-display);
+  font-size: 32px;
+  letter-spacing: 0.5px;
+  margin: 8px 0 12px;
+}
+
+.notfound__text {
+  color: var(--color-text-dim);
+  max-width: 380px;
+  margin: 0 0 28px;
+  line-height: 1.6;
+}
+
+.notfound__link {
+  background: var(--color-accent);
+  color: #fff;
+  padding: 12px 26px;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.notfound__link:hover {
+  background: var(--color-accent-hover);
+}

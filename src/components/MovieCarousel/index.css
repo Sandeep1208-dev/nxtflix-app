@@ -1,0 +1,111 @@
+.carousel {
+  margin: 36px 0;
+}
+
+.carousel__title {
+  font-family: var(--font-display);
+  font-size: 24px;
+  letter-spacing: 0.5px;
+  margin: 0 0 16px;
+  padding: 0 48px;
+}
+
+.carousel__viewport {
+  overflow: hidden;
+  width: 100%;
+}
+
+.carousel__track {
+  display: flex;
+  gap: 16px;
+  width: max-content;
+  padding: 0 48px;
+  animation-duration: 42s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.carousel__track--left {
+  animation-name: scroll-left;
+}
+
+.carousel__track--right {
+  animation-name: scroll-right;
+  animation-direction: reverse;
+}
+
+.carousel__viewport:hover .carousel__track,
+.carousel__track:focus-within {
+  animation-play-state: paused;
+}
+
+@keyframes scroll-left {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes scroll-right {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.carousel__item {
+  position: relative;
+  flex: 0 0 auto;
+  width: 190px;
+  aspect-ratio: 2 / 3;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  display: block;
+  color: var(--color-text);
+}
+
+.carousel__item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.carousel__item-overlay {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 10px 10px 8px;
+  background: linear-gradient(to top, rgba(10, 10, 13, 0.92), rgba(10, 10, 13, 0));
+}
+
+.carousel__item-title {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.carousel__item-meta {
+  margin: 2px 0 0;
+  font-size: 11px;
+  color: var(--color-text-dim);
+}
+
+@media (max-width: 640px) {
+  .carousel__title,
+  .carousel__track {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .carousel__item {
+    width: 140px;
+  }
+}

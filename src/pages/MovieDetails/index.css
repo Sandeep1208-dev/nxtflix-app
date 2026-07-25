@@ -1,0 +1,140 @@
+.details {
+  min-height: 100vh;
+  padding-bottom: 64px;
+}
+
+.details__backdrop {
+  height: 46vh;
+  min-height: 320px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  margin-top: calc(var(--header-height) * -1);
+}
+
+.details__backdrop-fade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(10, 10, 13, 0.35), var(--color-bg) 92%);
+}
+
+.details__content {
+  position: relative;
+  margin-top: -80px;
+}
+
+.details__back {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
+  padding: 9px 18px;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 24px;
+}
+
+.details__back:hover {
+  border-color: var(--color-text-faint);
+}
+
+.details__body {
+  display: flex;
+  gap: 36px;
+}
+
+.details__poster {
+  width: 260px;
+  flex: 0 0 260px;
+  border-radius: var(--radius-lg);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+.details__info {
+  flex: 1;
+  padding-top: 8px;
+}
+
+.details__title {
+  font-family: var(--font-display);
+  font-size: 44px;
+  letter-spacing: 0.5px;
+  margin: 0 0 16px;
+}
+
+.details__meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  color: var(--color-text-dim);
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+.details__genre-tag {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.details__rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--color-gold);
+  font-weight: 700;
+}
+
+.details__overview {
+  font-size: 15.5px;
+  line-height: 1.75;
+  color: var(--color-text-dim);
+  max-width: 640px;
+  margin: 0 0 30px;
+}
+
+.details__watchlater {
+  background: var(--color-accent);
+  color: #fff;
+  border: none;
+  padding: 13px 26px;
+  border-radius: var(--radius-sm);
+  font-size: 14.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.details__watchlater:hover {
+  background: var(--color-accent-hover);
+}
+
+.details__watchlater--active {
+  background: var(--color-surface);
+  border: 1px solid var(--color-gold);
+  color: var(--color-gold);
+}
+
+.details__watchlater--active:hover {
+  background: var(--color-surface-hover);
+}
+
+@media (max-width: 720px) {
+  .details__body {
+    flex-direction: column;
+  }
+
+  .details__poster {
+    width: 180px;
+    flex-basis: auto;
+  }
+
+  .details__title {
+    font-size: 32px;
+  }
+}

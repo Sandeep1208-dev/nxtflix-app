@@ -1,0 +1,73 @@
+.home {
+  min-height: 100vh;
+  padding-bottom: 64px;
+}
+
+.hero {
+  position: relative;
+  padding: 72px 0 56px;
+  background:
+    radial-gradient(circle at 15% 0%, rgba(224, 55, 74, 0.18), transparent 55%),
+    url('https://picsum.photos/seed/nxtflixhero/1600/900') center / cover no-repeat;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(10, 10, 13, 0.55), var(--color-bg) 95%);
+}
+
+.hero__inner {
+  position: relative;
+}
+
+.hero__title {
+  font-family: var(--font-display);
+  font-size: 52px;
+  letter-spacing: 0.5px;
+  margin: 0 0 14px;
+  max-width: 640px;
+}
+
+.hero__subtitle {
+  font-size: 16px;
+  color: var(--color-text-dim);
+  max-width: 520px;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.home__catalog {
+  margin-top: 24px;
+}
+
+.home__catalog-title {
+  font-family: var(--font-display);
+  font-size: 26px;
+  letter-spacing: 0.5px;
+  margin: 0;
+}
+
+.home__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 24px 18px;
+}
+
+.home__empty {
+  color: var(--color-text-faint);
+  padding: 40px 0;
+  text-align: center;
+  font-size: 15px;
+}
+
+@media (max-width: 640px) {
+  .hero {
+    padding: 48px 0 36px;
+  }
+
+  .hero__title {
+    font-size: 36px;
+  }
+}
